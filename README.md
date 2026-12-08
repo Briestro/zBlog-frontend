@@ -31,7 +31,7 @@ This app connects to the [zBlog API](https://github.com/Briestro/zBlog-backend).
 - Protected routes that redirect guests to the login page
 - Automatic logout when a session expires
 - Loading and empty states, with error messages for failed actions
-- Responsive layout
+- Mobile-friendly layout with a compact navigation bar on small screens
 
 ## Getting Started
 

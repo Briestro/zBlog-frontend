@@ -92,4 +92,21 @@ function logout() {
   color: var(--gray-700);
 }
 .btn-sm { padding: 7px 14px; font-size: 0.82rem; }
+
+/* Small screens: keep everything on one row */
+@media (max-width: 520px) {
+  .nav-inner { padding: 0 12px; }
+  .nav-brand { font-size: 1.45rem; }
+  .nav-links { gap: 8px; }
+  .nav-link { display: none; }
+  .nav-user { gap: 8px; }
+  .user-name {
+    max-width: 72px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .badge { display: none; }
+  .btn-sm { padding: 6px 10px; white-space: nowrap; }
+}
 </style>
